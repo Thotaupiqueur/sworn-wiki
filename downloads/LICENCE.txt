@@ -1,0 +1,18 @@
+SWORN Console
+Copyright (c) 2026 Thotaupiqueur. Tous droits réservés. / All rights reserved.
+
+FR
+Vous pouvez télécharger ce mod et l'utiliser gratuitement, pour votre usage personnel.
+Sans accord écrit de l'auteur, il est interdit de le modifier, de le décompiler pour en
+réutiliser le code, de le redistribuer, de le remettre en ligne ailleurs, de le vendre
+ou de publier une version dérivée. Pour le partager, donnez le lien de la page officielle :
+https://thotaupiqueur.github.io/sworn-wiki/mods/
+Le mod est fourni sans garantie. Sauvegardez votre partie avant de l'utiliser.
+Mod non officiel, sans lien avec Windwalk Games.
+
+EN
+You may download and use this mod for free, for personal use.
+Without the author's written permission you may not modify it, decompile it to reuse its
+code, redistribute it, re-upload it, sell it or publish a derivative version. To share it,
+link to the official page above. Provided without warranty. Back up your save before use.
+Unofficial mod, not affiliated with Windwalk Games.
