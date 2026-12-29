@@ -5,6 +5,12 @@ q.addEventListener('input', () => {
   box.replaceChildren(...hits.map(([n, u]) => Object.assign(document.createElement('a'), {href: root + u + '/', textContent: n})));
   box.hidden = !hits.length;
 });
+// extraits d'attaques : lecture seulement quand ils sont à l'écran
+const clips = document.querySelectorAll('.moves video');
+if (clips.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const watch = new IntersectionObserver(list => list.forEach(x => x.isIntersecting ? x.target.play().catch(() => {}) : x.target.pause()), {threshold: .4});
+  clips.forEach(v => watch.observe(v));
+}
 // tri et filtres des tableaux d'ennemis
 document.addEventListener('click', e => {
   const th = e.target.closest('th[data-sort]'), btn = e.target.closest('[data-type]');
