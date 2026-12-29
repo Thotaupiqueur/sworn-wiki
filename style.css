@@ -1,16 +1,17 @@
 /* Couleurs et décor repris du grimoire de SWORN : panneau bleu-vert, parchemin, fond du menu */
 @font-face{font-family:Rubik;src:url(fonts/Rubik.ttf);font-weight:300 900;font-display:swap}
 @font-face{font-family:Mirza;src:url(fonts/Mirza-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Wallau;src:url(fonts/DSWallau.ttf);font-display:swap}
 :root{--ink:#24170d;--soft:#5c432a;--red:#7a1f14;--teal:#1c353f;--teal2:#24464f;--paper:#e6d6b0;--cell:#efe3c4;--line:#8a6a42;--gold:#e9c46a}
 *{box-sizing:border-box}
 body{margin:0;font:15px/1.6 Rubik,sans-serif;color:var(--ink);background:#08302c url(img/theme/fond.jpg) center/cover fixed}
 a{color:var(--red);text-decoration:none;font-weight:500}a:hover{text-decoration:underline}
 h1,h2,h3{font-family:Mirza,serif;font-weight:700;line-height:1.25;color:var(--red)}
-h1{font-size:40px;margin:0 0 14px;border-bottom:2px solid var(--line);padding-bottom:2px}
+h1{font-family:Wallau,Mirza,serif;font-weight:400;font-size:40px;margin:0 0 14px;border-bottom:2px solid var(--line);padding-bottom:2px}
 h2{font-size:29px;border-bottom:1px solid var(--line);margin:26px 0 12px;clear:both}
 h3{font-size:22px;margin:18px 0 6px}
 header{display:flex;gap:24px;align-items:center;padding:6px 20px;background:#0f1f25;border-bottom:3px solid #07110f;position:sticky;top:0;z-index:5}
-.logo{font:700 30px Mirza,serif;color:var(--paper)}.logo b{color:var(--gold)}
+.logo{font:400 30px Wallau,Mirza,serif;color:var(--paper)}.logo b{color:var(--gold)}
 .logo:hover{text-decoration:none}
 .tabs{display:none;gap:18px}.tabs a{color:var(--paper)}
 #q{margin-left:auto;width:min(360px,45vw);padding:6px 12px;background:var(--paper);color:var(--ink);border:2px solid #07110f;border-radius:2px;font:inherit}
@@ -33,8 +34,8 @@ blockquote{margin:0 0 14px;padding:0 24px;font-style:italic;color:var(--soft);te
 .box{border:2px solid var(--teal);margin-bottom:16px;background:#f1e6cac9}
 .box h2{margin:0;border:0;padding:4px 12px;background:var(--teal);color:var(--paper);font-size:22px;text-align:center}
 .box p{padding:0 14px}
-.welcome{text-align:center;padding:4px 20px 14px;margin-bottom:16px;border-bottom:2px solid var(--line)}
-.welcome h1{border:0;margin:0;font-size:56px}.welcome p{margin:0 auto;max-width:720px}
+.welcome{padding:0 0 14px;margin-bottom:16px;border-bottom:2px solid var(--line)}
+.welcome h1{border:0;margin:0 0 4px}.welcome p{margin:0;max-width:760px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;align-items:start}
 .cols .box ul{margin:8px 0;padding-left:30px}
 .tiles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:12px}
