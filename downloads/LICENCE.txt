@@ -7,6 +7,7 @@ Sans accord écrit de l'auteur, il est interdit de le modifier, de le décompile
 réutiliser le code, de le redistribuer, de le remettre en ligne ailleurs, de le vendre
 ou de publier une version dérivée. Pour le partager, donnez le lien de la page officielle :
 https://thotaupiqueur.github.io/sworn-wiki/mods/
+Le code source est publié uniquement pour que chacun puisse le lire et le vérifier.
 Le mod est fourni sans garantie. Sauvegardez votre partie avant de l'utiliser.
 Mod non officiel, sans lien avec Windwalk Games.
 
@@ -14,5 +15,6 @@ EN
 You may download and use this mod for free, for personal use.
 Without the author's written permission you may not modify it, decompile it to reuse its
 code, redistribute it, re-upload it, sell it or publish a derivative version. To share it,
-link to the official page above. Provided without warranty. Back up your save before use.
+link to the official page above. The source code is published only so that anyone can read and check it.
+Provided without warranty. Back up your save before use.
 Unofficial mod, not affiliated with Windwalk Games.
