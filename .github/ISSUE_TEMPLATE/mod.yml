@@ -1,0 +1,17 @@
+name: Proposer un mod
+description: Ajouter un mod au wiki
+labels: [mod]
+body:
+  - {type: input, id: name, attributes: {label: Nom}, validations: {required: true}}
+  - {type: input, id: source, attributes: {label: Dépôt du code source (https)}, validations: {required: true}}
+  - {type: input, id: commit, attributes: {label: Commit à relire (40 caractères)}, validations: {required: true}}
+  - {type: textarea, id: summary, attributes: {label: Ce que fait le mod}, validations: {required: true}}
+  - {type: textarea, id: effects, attributes: {label: Effets sur la sauvegarde et les parties à plusieurs}, validations: {required: true}}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Règles
+      options:
+        - {label: Aucun fichier ni image du jeu, required: true}
+        - {label: Aucun contenu payant débloqué, required: true}
+        - {label: Aucun envoi de données ni téléchargement de code non signalé, required: true}
